@@ -1,0 +1,17 @@
+Enemigos de la práctica 4
+
+Autor: Kenney Vleugels (Kenney.nl).
+Paquete: Platformer Art more enemies and animations.
+Publicación original del autor:
+https://opengameart.org/content/platformer-art-more-animations-and-enemies
+Archivo original:
+https://opengameart.org/sites/default/files/moreEnemiesAnimations.zip
+Licencia: Creative Commons Zero CC0. Texto original: Kenney-License.txt.
+
+Archivo local       Archivo original
+SlimeGreen_0.png    Enemy sprites/slimeGreen.png
+SlimeGreen_1.png    Enemy sprites/slimeGreen_walk.png
+Ladybug_0.png       Enemy sprites/ladyBug.png
+Ladybug_1.png       Enemy sprites/ladyBug_walk.png
+
+Los cuatro PNG conservan los píxeles originales; solo se cambiaron sus nombres.

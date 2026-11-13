@@ -1,6 +1,7 @@
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(Rigidbody2D), typeof(BoxCollider2D))]
 [RequireComponent(typeof(Animator), typeof(SpriteRenderer))]
@@ -12,6 +13,7 @@ public class MovimientoJugador : MonoBehaviour
     [SerializeField, Min(1)] private int totalColeccionables = 5;
 
     private int objetosRecogidos;
+    private bool reiniciandoEscena;
 
     private static readonly int Caminando = Animator.StringToHash("Caminando");
     private static readonly int Saltando = Animator.StringToHash("Saltando");
@@ -31,7 +33,7 @@ public class MovimientoJugador : MonoBehaviour
         animador = GetComponent<Animator>();
         imagenJugador = GetComponent<SpriteRenderer>();
 
-        // detectar superficies que sostienen(prueba15 jjj) al jugador desde abajo.
+        // detectar superficies que sostienen al jugador desde abajo.
         filtroSuelo = new ContactFilter2D();
         filtroSuelo.useTriggers = false;
         filtroSuelo.SetNormalAngle(45f, 135f);
@@ -107,6 +109,26 @@ public class MovimientoJugador : MonoBehaviour
 
         // Cada pulsacion se procesa una sola vez y nitido .
         saltoSolicitado = false;
+    }
+
+    // El contacto con cualquiera de los enemigos reinicia esta escena.
+    private void OnCollisionEnter2D(Collision2D colision)
+    {
+        if (!Application.isPlaying || reiniciandoEscena || colision == null)
+        {
+            return;
+        }
+
+        GameObject otro = colision.gameObject;
+        if (!otro.CompareTag("Enemy") ||
+            otro.layer != LayerMask.NameToLayer("Enemies"))
+        {
+            return;
+        }
+
+        // Evita solicitar dos recargas si llegan varios contactos en el mismo cuadro.
+        reiniciandoEscena = true;
+        SceneManager.LoadScene(gameObject.scene.name);
     }
 
     private void OnTriggerEnter2D(Collider2D otro)
