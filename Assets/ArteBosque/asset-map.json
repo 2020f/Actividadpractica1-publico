@@ -1,0 +1,822 @@
+{
+  "Terrain/GrassMid.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/grassMid.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "011221effffc60ea3303fd92f132fada1309297a7a1f0fd5a889ab0b838fb5af",
+    "license": "CC0 1.0"
+  },
+  "Terrain/GrassLeft.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/grassLeft.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "bf598e6d756bc58cd69846afb3f34276228ac0196b37b1216e723f932cb9bee0",
+    "license": "CC0 1.0"
+  },
+  "Terrain/GrassRight.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/grassRight.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "8b746f9a812b7a12c0d5a7a265166a9139f915fe83e490167bcb9674c30aadc4",
+    "license": "CC0 1.0"
+  },
+  "Terrain/DirtCenter.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/dirtCenter.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "167e29a7298858ac1b75fbf99f43cd4ee23324b2ab7a66b4ceba905314ee25ec",
+    "license": "CC0 1.0"
+  },
+  "Terrain/GrassCenter.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/grassCenter.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "46396045b1b528769b51662ed725ab3206af8fbb4a9e31bbcfb442ff03dea54b",
+    "license": "CC0 1.0"
+  },
+  "Terrain/GrassCliffLeft.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/grassCliffLeft.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "7b9946e1b05176a9be3b22ed9c359b3f4029cea57b59d43089234f15b4f8a305",
+    "license": "CC0 1.0"
+  },
+  "Terrain/GrassCliffRight.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/grassCliffRight.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "fbca3f15d0756d8dbf3b94c271d0bc6bd8ae15aa849176bc51269a85fc1a3fc3",
+    "license": "CC0 1.0"
+  },
+  "Terrain/BridgeLogs.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/bridgeLogs.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      45,
+      70,
+      70
+    ],
+    "sha256": "c39316a64c5df980dfa56f0e9da84c1e7588ae3fe8b6e7fa5db4a8b47b2f32ff",
+    "license": "CC0 1.0"
+  },
+  "Terrain/StoneMid.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/stoneMid.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "cd74be6220673dc81a43c15dc499d460e9eb4d93ffb0e6fa5e4c2d7b4a7002b0",
+    "license": "CC0 1.0"
+  },
+  "Terrain/StoneLeft.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/stoneLeft.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "fc1e206de71a5ef1b7bece2db28a665baef836f9c50d6386fcd7a4c20ea1c2c1",
+    "license": "CC0 1.0"
+  },
+  "Terrain/StoneRight.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/stoneRight.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "93abdcc21d70b52cc5217f00ba999c0bfe2006fd0558bce1972fa7232f78c9f6",
+    "license": "CC0 1.0"
+  },
+  "Terrain/StoneCenter.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/stoneCenter.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "terrain",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.5
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "f5ba5eb1959fd843885051c667c52b4573d4cf560a7243172fc745ddfa94eb3f",
+    "license": "CC0 1.0"
+  },
+  "Props/Bush.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Items/bush.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "prop",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      44,
+      70,
+      70
+    ],
+    "sha256": "9e1bfe7700d79059ec199460061ee2cc405a3f3701f8e9ed55c6ad5459da7f49",
+    "license": "CC0 1.0"
+  },
+  "Props/Plant.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Items/plant.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "prop",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      19,
+      32,
+      51,
+      70
+    ],
+    "sha256": "13ae7e2f2fce03316939724e41d1f28e149368ed268025b2bad77f7570ee2597",
+    "license": "CC0 1.0"
+  },
+  "Props/PlantPurple.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Items/plantPurple.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "prop",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      8,
+      43,
+      62,
+      70
+    ],
+    "sha256": "f7f27aecf0ba227633df00dca57a61fcef63ee09c08f1e49847c3eb3e4eb3cdb",
+    "license": "CC0 1.0"
+  },
+  "Props/Rock.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Items/rock.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "prop",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      29,
+      70,
+      70
+    ],
+    "sha256": "2686811db40a1b6b2735b15fcf8f6ba7f8718592a424865bb918a0b6ef421840",
+    "license": "CC0 1.0"
+  },
+  "Props/FlagGreen0.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Items/flagGreen.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "prop",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      67,
+      70
+    ],
+    "sha256": "a7ebb8730105db02e010fc40a7f30d97f4bf69f65ddfc836b0a45864c41472ab",
+    "license": "CC0 1.0"
+  },
+  "Props/FlagGreen1.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Items/flagGreen2.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "prop",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      67,
+      70
+    ],
+    "sha256": "4549aed43835439e38aa5938249e41751f00d2dcc0e0336d9cc26db23f9a39f9",
+    "license": "CC0 1.0"
+  },
+  "Props/SignRight.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Base pack/Tiles/signRight.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "prop",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      3,
+      0,
+      67,
+      70
+    ],
+    "sha256": "fa0fc4307b47da3e829b9cd05abda17fd3590703363cba73d5ae87f1fc321ab6",
+    "license": "CC0 1.0"
+  },
+  "Props/CabinWall.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Buildings expansion/Tiles/houseDark.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "building",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "f6e58e0d7327aa6e92d0dd4c7ad1af5a0e181b65ef4a897ac470a1930f75440a",
+    "license": "CC0 1.0"
+  },
+  "Props/CabinDoorBottom.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Buildings expansion/Tiles/doorKnob.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "building",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "2676e36cadc606d852e5f75646ad241277a3d4814b6fbc8eea2b845d5f6064f0",
+    "license": "CC0 1.0"
+  },
+  "Props/CabinDoorTop.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Buildings expansion/Tiles/doorWindowTop.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "building",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      30,
+      70,
+      70
+    ],
+    "sha256": "291b3c82c4f0e5ed8201582a2c283509bcceb9165652a69398c62008a9cbc8bf",
+    "license": "CC0 1.0"
+  },
+  "Props/CabinWindow.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Buildings expansion/Tiles/window.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "building",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      4,
+      0,
+      65,
+      70
+    ],
+    "sha256": "db2f1d5ec8b4ad9daee312d8ccd076c4cbf93fcce98f005c0b73357e3f498a1f",
+    "license": "CC0 1.0"
+  },
+  "Props/CabinRoofLeft.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Buildings expansion/Tiles/roofRedTopLeft.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "building",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      11,
+      70
+    ],
+    "sha256": "6baaffc602ab2c5553cc4ae610e52e49ef74e79cabd12eca86a4b9af00cea4e3",
+    "license": "CC0 1.0"
+  },
+  "Props/CabinRoofMid.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Buildings expansion/Tiles/roofRedTopMid.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "building",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      70,
+      70
+    ],
+    "sha256": "dbf677f8eca0b3d1977e55381d253cdb98c14b839a0fe20694c7f1f71b2510c0",
+    "license": "CC0 1.0"
+  },
+  "Props/CabinRoofRight.png": {
+    "archive": "kenney-platformer-complete.zip",
+    "original": "Buildings expansion/Tiles/roofRedTopRight.png",
+    "width": 70,
+    "height": 70,
+    "tipo": "building",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      59,
+      0,
+      70,
+      70
+    ],
+    "sha256": "5ef608c03a2432a827f5965264974e4e7b839421df1faf0c7bd1b1a43a71835f",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/CloudsFar.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/Flat/clouds1.png",
+    "width": 1001,
+    "height": 206,
+    "tipo": "parallax_clouds",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      1001,
+      206
+    ],
+    "sha256": "06e23273d0492bd9bdb2767404fafee6155cfe5f58a79dc09fe94e633514b86f",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/CloudsFar2.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/Flat/clouds2.png",
+    "width": 1000,
+    "height": 246,
+    "tipo": "parallax_clouds",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      1000,
+      246
+    ],
+    "sha256": "a0db09b7b1a6c80fe34a2414c08f5dd6b03e7776557762495fbd56009183b244",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/HillsFar.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/Flat/hills1.png",
+    "width": 1001,
+    "height": 128,
+    "tipo": "parallax_hills",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      1001,
+      128
+    ],
+    "sha256": "1264021ed5a69b214d22dfa6562a6bed54ee0f9c374bfafa5f9165cabdf63800",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/MountainFar.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/Flat/mountain1.png",
+    "width": 286,
+    "height": 306,
+    "tipo": "parallax_mountains",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      286,
+      306
+    ],
+    "sha256": "93a043382bd62029d11981df7e32542f1c68b7dd90c9f7f7e7026c00a83027b9",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/MountainFar2.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/Flat/mountain2.png",
+    "width": 249,
+    "height": 242,
+    "tipo": "parallax_mountains",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      249,
+      242
+    ],
+    "sha256": "67f49ed4a29153cd327268d1e287bec6c4171570b78bc80fd3958dd24561d57f",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/TreePine.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/Flat/tree01.png",
+    "width": 136,
+    "height": 293,
+    "tipo": "parallax_trees",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      136,
+      293
+    ],
+    "sha256": "ea3a81fb7078dfc9e60e2a46ce338ff2534c7cd80edcc7b150d710ee264c7e25",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/TreeRound.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/Flat/tree02.png",
+    "width": 128,
+    "height": 230,
+    "tipo": "parallax_trees",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      128,
+      230
+    ],
+    "sha256": "d5428cf6d9299e06f9326799ebfe018d9ed10def97d65bd402d42e628c5b928d",
+    "license": "CC0 1.0"
+  },
+  "Backgrounds/GrassTuft.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/grass1.png",
+    "width": 26,
+    "height": 29,
+    "tipo": "foreground_grass",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      26,
+      29
+    ],
+    "sha256": "3664774005a247e6d192e93beb149367dde83511a4cee4eb301769d7996c22cb",
+    "license": "CC0 1.0"
+  },
+  "Props/TreePine.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/tree03.png",
+    "width": 136,
+    "height": 293,
+    "tipo": "foreground_tree",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      136,
+      293
+    ],
+    "sha256": "0118e053238cd4ec73021c62d8f86d219c681dfa8bd3bc06563d63f57112ceb0",
+    "license": "CC0 1.0"
+  },
+  "Props/TreeRound.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/tree05.png",
+    "width": 129,
+    "height": 230,
+    "tipo": "foreground_tree",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      129,
+      230
+    ],
+    "sha256": "fc9aeb99df42fc0abe005be144ae2c62e4796da138540b93f8f6d57c389ef6eb",
+    "license": "CC0 1.0"
+  },
+  "Props/Cabin.png": {
+    "archive": "kenney-background-elements.zip",
+    "original": "PNG/house_beige_front.png",
+    "width": 102,
+    "height": 115,
+    "tipo": "building",
+    "ppu": 100,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      102,
+      115
+    ],
+    "sha256": "839c1cffaa3ccd4d3293eccfc725e8702b1c4574f153dca2c1f82619e43be483",
+    "license": "CC0 1.0"
+  },
+  "Enemies/Snail0.png": {
+    "archive": "moreEnemiesAnimations.zip",
+    "original": "Enemy sprites/snail.png",
+    "width": 55,
+    "height": 40,
+    "tipo": "enemy_frame",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      55,
+      40
+    ],
+    "sha256": "c1b8594b091a7af1814b50efc99bf70d03cd78bd1eda97e111d94a3b2a04e45f",
+    "license": "CC0 1.0"
+  },
+  "Enemies/Snail1.png": {
+    "archive": "moreEnemiesAnimations.zip",
+    "original": "Enemy sprites/snail_walk.png",
+    "width": 60,
+    "height": 40,
+    "tipo": "enemy_frame",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      60,
+      40
+    ],
+    "sha256": "ea33876e2707cbb9c70382bb5a132a3300e60382dd42894c4376efd858f06b1f",
+    "license": "CC0 1.0"
+  },
+  "Enemies/Mouse0.png": {
+    "archive": "moreEnemiesAnimations.zip",
+    "original": "Enemy sprites/mouse.png",
+    "width": 59,
+    "height": 35,
+    "tipo": "enemy_frame",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      59,
+      35
+    ],
+    "sha256": "b0e3e3990944f6cb609a6321fd77d1fb3799abf4b26ed782f67221a5c7bc079e",
+    "license": "CC0 1.0"
+  },
+  "Enemies/Mouse1.png": {
+    "archive": "moreEnemiesAnimations.zip",
+    "original": "Enemy sprites/mouse_walk.png",
+    "width": 58,
+    "height": 35,
+    "tipo": "enemy_frame",
+    "ppu": 70,
+    "suggested_pivot": [
+      0.5,
+      0.0
+    ],
+    "alpha_bbox_pixels": [
+      0,
+      0,
+      58,
+      35
+    ],
+    "sha256": "9c223a3e4087135808b6f7b30fbe8ba7b919091f743add43eb480dd350b2b17c",
+    "license": "CC0 1.0"
+  }
+}

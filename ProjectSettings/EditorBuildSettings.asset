@@ -6,6 +6,12 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/BosqueDelHambre.unity
+    guid: ecbd9582266304240886c1d22ae2fa4a
+  - enabled: 1
+    path: Assets/Scenes/NocheDeCenizas.unity
+    guid: ce016c3f6a0945d42b13281bd7a22f6b
+  - enabled: 1
     path: Assets/Scenes/nivel1.unity
     guid: 5186fb2a8aff32a42bea911affdf1e15
   m_configObjects:

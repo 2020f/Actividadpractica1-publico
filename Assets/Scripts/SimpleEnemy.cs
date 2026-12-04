@@ -7,6 +7,7 @@ public class SimpleEnemy : MonoBehaviour
     [SerializeField, Min(0.01f)] private float velocidad = 1.5f;
     [SerializeField, Min(0.05f)] private float distanciaPatrulla = 1.5f;
     [SerializeField] private bool iniciarHaciaDerecha = true;
+    [SerializeField] private bool spriteMiraDerecha = true;
 
     private Rigidbody2D cuerpo;
     private SpriteRenderer imagen;
@@ -58,7 +59,7 @@ public class SimpleEnemy : MonoBehaviour
 
         if (Mathf.Abs(velocidadX) > 0.001f)
         {
-            imagen.flipX = velocidadX < 0f;
+            imagen.flipX = spriteMiraDerecha ? velocidadX < 0f : velocidadX > 0f;
         }
     }
 

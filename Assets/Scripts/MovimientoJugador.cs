@@ -14,6 +14,10 @@ public class MovimientoJugador : MonoBehaviour
 
     private int objetosRecogidos;
     private bool reiniciandoEscena;
+    private SupervivenciaJugador supervivencia;
+
+    public int ObjetosRecogidos => objetosRecogidos;
+    public int TotalColeccionables => totalColeccionables;
 
     private static readonly int Caminando = Animator.StringToHash("Caminando");
     private static readonly int Saltando = Animator.StringToHash("Saltando");
@@ -32,6 +36,7 @@ public class MovimientoJugador : MonoBehaviour
         cuerpo = GetComponent<Rigidbody2D>();
         animador = GetComponent<Animator>();
         imagenJugador = GetComponent<SpriteRenderer>();
+        supervivencia = GetComponent<SupervivenciaJugador>();
 
         // detectar superficies que sostienen al jugador desde abajo.
         filtroSuelo = new ContactFilter2D();
@@ -45,6 +50,11 @@ public class MovimientoJugador : MonoBehaviour
     private void Update()
     {
         direccionHorizontal = 0f;
+        if (supervivencia != null && supervivencia.ControlBloqueado)
+        {
+            saltoSolicitado = false;
+            return;
+        }
 
         Keyboard teclado = Keyboard.current;
 
@@ -84,10 +94,19 @@ public class MovimientoJugador : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (supervivencia != null && supervivencia.ControlBloqueado)
+        {
+            // Conserva el impulso del golpe; la victoria bloquea el cuerpo.
+            saltoSolicitado = false;
+            animador.SetBool(Caminando, false);
+            animador.SetBool(Saltando, !cuerpo.IsTouching(filtroSuelo));
+            return;
+        }
         Vector2 velocidadActual = cuerpo.linearVelocity;
 
         // Movimiento horizontal por ahora si .
-        velocidadActual.x = direccionHorizontal * velocidad;
+        float multiplicador = supervivencia != null ? supervivencia.MultiplicadorVelocidad : 1f;
+        velocidadActual.x = direccionHorizontal * velocidad * multiplicador;
 
         // Comprobar si una superficie sostiene al personaje.
         bool enSuelo = cuerpo.IsTouching(filtroSuelo);
@@ -111,7 +130,7 @@ public class MovimientoJugador : MonoBehaviour
         saltoSolicitado = false;
     }
 
-    // El contacto con cualquiera de los enemigos reinicia esta escena.
+    // Aplica daño en el bosque; en la práctica anterior reinicia la escena.
     private void OnCollisionEnter2D(Collision2D colision)
     {
         if (!Application.isPlaying || reiniciandoEscena || colision == null)
@@ -123,6 +142,13 @@ public class MovimientoJugador : MonoBehaviour
         if (!otro.CompareTag("Enemy") ||
             otro.layer != LayerMask.NameToLayer("Enemies"))
         {
+            return;
+        }
+
+        if (supervivencia != null)
+        {
+            // En el bosque un golpe consume energia; los campamentos conservan el progreso.
+            supervivencia.RecibirImpacto(otro.transform.position);
             return;
         }
 
@@ -140,10 +166,16 @@ public class MovimientoJugador : MonoBehaviour
             return;
         }
 
+        if (supervivencia != null && supervivencia.Completado) return;
+        AlimentoEnergia alimento = otro.GetComponent<AlimentoEnergia>();
+        float energiaAlimento = alimento != null ? alimento.Energia : 22f;
+        Vector3 posicionAlimento = otro.transform.position;
+
         // Desactivar de inmediato evita contar dos contactos del mismo objeto.
         otro.gameObject.SetActive(false);
         objetosRecogidos++;
         ActualizarContador();
+        if (supervivencia != null) supervivencia.Comer(energiaAlimento, posicionAlimento);
 
         if (Application.isPlaying)
         {
@@ -155,7 +187,9 @@ public class MovimientoJugador : MonoBehaviour
     {
         if (contadorJuego != null)
         {
-            contadorJuego.text = $"Objetos: {objetosRecogidos} / {totalColeccionables}";
+            contadorJuego.text = supervivencia != null
+                ? $"Alimentos {objetosRecogidos} / {totalColeccionables}"
+                : $"Objetos: {objetosRecogidos} / {totalColeccionables}";
         }
     }
 }
